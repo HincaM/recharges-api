@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "recharges_api.Endpoints.OperatorsEndpoints",
+    "Method": "Create",
+    "RelativePath": "operators/createOperator",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "recharges_api.Application.Features.Operators.Commands.CreateOperator.CreateOperatorCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ErrorOr.ErrorOr\u00601[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "recharges_api.Endpoints.OperatorsEndpoints",
+    "Method": "Get",
+    "RelativePath": "operators/getOperators",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ErrorOr.ErrorOr\u00601[[System.Collections.Generic.List\u00601[[recharges_api.Application.Features.Operators.Queries.GetOperators.OperatorDto, recharges-api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "recharges_api.Endpoints.RechargesEndpoints",
+    "Method": "Add",
+    "RelativePath": "recharges/addRecharge",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "recharges_api.Application.Features.Recharges.Commands.AddRecharge.AddRechargeCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ErrorOr.ErrorOr\u00601[[System.Boolean, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "recharges_api.Endpoints.RechargesEndpoints",
+    "Method": "GetResume",
+    "RelativePath": "recharges/getResumeRecharges",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ErrorOr.ErrorOr\u00601[[System.Collections.Generic.List\u00601[[recharges_api.Application.Features.Recharges.Queries.GetResumeRecharges.ResumeRechargeDto, recharges-api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "application/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

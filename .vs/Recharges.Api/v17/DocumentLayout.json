@@ -1,0 +1,232 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\endpoints\\operatorsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\endpoints\\operatorsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\application\\features\\operators\\commands\\createoperator\\createoperatorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\application\\features\\operators\\commands\\createoperator\\createoperatorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\application\\features\\recharges\\queries\\getresumerecharges\\getresumerechargesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\application\\features\\recharges\\queries\\getresumerecharges\\getresumerechargesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\endpoints\\rechargesendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\endpoints\\rechargesendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\application\\features\\recharges\\commands\\addrecharge\\addrechargecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\application\\features\\recharges\\commands\\addrecharge\\addrechargecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\infrastructure\\configurations\\rechargeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\infrastructure\\configurations\\rechargeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\application\\features\\operators\\queries\\getoperators\\getoperatorsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\application\\features\\operators\\queries\\getoperators\\getoperatorsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\globalnamespace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\globalnamespace.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\infrastructure\\context\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\infrastructure\\context\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|e:\\private\\juan\\praxis\\prueba\\recharges.api\\recharges-api\\infrastructure\\configurations\\operatorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0870D9CD-0D36-4154-B378-1B4C3B2F7EEC}|recharges-api\\recharges-api.csproj|solutionrelative:recharges-api\\infrastructure\\configurations\\operatorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 785,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateOperatorCommand.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Operators\\Commands\\CreateOperator\\CreateOperatorCommand.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Application\\Features\\Operators\\Commands\\CreateOperator\\CreateOperatorCommand.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Operators\\Commands\\CreateOperator\\CreateOperatorCommand.cs",
+              "RelativeToolTip": "recharges-api\\Application\\Features\\Operators\\Commands\\CreateOperator\\CreateOperatorCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T02:01:52.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\SeedData.cs",
+              "RelativeDocumentMoniker": "recharges-api\\SeedData.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\SeedData.cs",
+              "RelativeToolTip": "recharges-api\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T00:30:44.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Program.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Program.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Program.cs",
+              "RelativeToolTip": "recharges-api\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:36:03.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GlobalNameSpace.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\GlobalNameSpace.cs",
+              "RelativeDocumentMoniker": "recharges-api\\GlobalNameSpace.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\GlobalNameSpace.cs",
+              "RelativeToolTip": "recharges-api\\GlobalNameSpace.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:34:30.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OperatorsEndpoints.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Endpoints\\OperatorsEndpoints.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Endpoints\\OperatorsEndpoints.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Endpoints\\OperatorsEndpoints.cs",
+              "RelativeToolTip": "recharges-api\\Endpoints\\OperatorsEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T00:32:32.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Infrastructure\\Context\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Infrastructure\\Context\\ApplicationContext.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Infrastructure\\Context\\ApplicationContext.cs",
+              "RelativeToolTip": "recharges-api\\Infrastructure\\Context\\ApplicationContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:47:50.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddRechargeCommand.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Recharges\\Commands\\AddRecharge\\AddRechargeCommand.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Application\\Features\\Recharges\\Commands\\AddRecharge\\AddRechargeCommand.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Recharges\\Commands\\AddRecharge\\AddRechargeCommand.cs",
+              "RelativeToolTip": "recharges-api\\Application\\Features\\Recharges\\Commands\\AddRecharge\\AddRechargeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T22:38:02.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetResumeRechargesQuery.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Recharges\\Queries\\GetResumeRecharges\\GetResumeRechargesQuery.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Application\\Features\\Recharges\\Queries\\GetResumeRecharges\\GetResumeRechargesQuery.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Recharges\\Queries\\GetResumeRecharges\\GetResumeRechargesQuery.cs",
+              "RelativeToolTip": "recharges-api\\Application\\Features\\Recharges\\Queries\\GetResumeRecharges\\GetResumeRechargesQuery.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA7wBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T23:42:23.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RechargesEndpoints.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Endpoints\\RechargesEndpoints.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Endpoints\\RechargesEndpoints.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Endpoints\\RechargesEndpoints.cs",
+              "RelativeToolTip": "recharges-api\\Endpoints\\RechargesEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T23:14:52.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RechargeConfiguration.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Infrastructure\\Configurations\\RechargeConfiguration.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Infrastructure\\Configurations\\RechargeConfiguration.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Infrastructure\\Configurations\\RechargeConfiguration.cs",
+              "RelativeToolTip": "recharges-api\\Infrastructure\\Configurations\\RechargeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T23:51:19.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OperatorConfiguration.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Infrastructure\\Configurations\\OperatorConfiguration.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Infrastructure\\Configurations\\OperatorConfiguration.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Infrastructure\\Configurations\\OperatorConfiguration.cs",
+              "RelativeToolTip": "recharges-api\\Infrastructure\\Configurations\\OperatorConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T18:40:50.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetOperatorsQuery.cs",
+              "DocumentMoniker": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Operators\\Queries\\GetOperators\\GetOperatorsQuery.cs",
+              "RelativeDocumentMoniker": "recharges-api\\Application\\Features\\Operators\\Queries\\GetOperators\\GetOperatorsQuery.cs",
+              "ToolTip": "E:\\private\\Juan\\Praxis\\Prueba\\Recharges.Api\\recharges-api\\Application\\Features\\Operators\\Queries\\GetOperators\\GetOperatorsQuery.cs",
+              "RelativeToolTip": "recharges-api\\Application\\Features\\Operators\\Queries\\GetOperators\\GetOperatorsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T00:31:09.094Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
